@@ -1,0 +1,745 @@
+[2025-01-07 10:21:24]	[done]
+	build successfully !
+
+[2025-01-07 10:28:04]	compilation failed at : "e:\51Proj\Calendar\src\LCD1602.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\LCD1602.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\LCD1602.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\LCD1602.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C318 IN LINE 1 OF .\SRC\LCD1602.C: can't open file 'REGX52.H'
+*** ERROR C202 IN LINE 4 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 5 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 6 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 34 OF .\SRC\LCD1602.C: 'LCD_RS': undefined identifier
+*** ERROR C202 IN LINE 35 OF .\SRC\LCD1602.C: 'LCD_RW': undefined identifier
+*** ERROR C202 IN LINE 36 OF .\SRC\LCD1602.C: 'P0': undefined identifier
+*** ERROR C202 IN LINE 37 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 39 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 50 OF .\SRC\LCD1602.C: 'LCD_RS': undefined identifier
+*** ERROR C202 IN LINE 51 OF .\SRC\LCD1602.C: 'LCD_RW': undefined identifier
+*** ERROR C202 IN LINE 52 OF .\SRC\LCD1602.C: 'P0': undefined identifier
+*** ERROR C202 IN LINE 53 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 55 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  13 ERROR(S)
+
+[2025-01-07 10:30:57]	compilation failed at : "e:\51Proj\Calendar\src\LCD1602.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\LCD1602.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\LCD1602.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\LCD1602.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C318 IN LINE 1 OF .\SRC\LCD1602.C: can't open file 'REGX52.H'
+*** ERROR C202 IN LINE 4 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 5 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 6 OF .\SRC\LCD1602.C: 'P2': undefined identifier
+*** ERROR C202 IN LINE 33 OF .\SRC\LCD1602.C: 'LCD_RS': undefined identifier
+*** ERROR C202 IN LINE 34 OF .\SRC\LCD1602.C: 'LCD_RW': undefined identifier
+*** ERROR C202 IN LINE 35 OF .\SRC\LCD1602.C: 'P0': undefined identifier
+*** ERROR C202 IN LINE 36 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 38 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 49 OF .\SRC\LCD1602.C: 'LCD_RS': undefined identifier
+*** ERROR C202 IN LINE 50 OF .\SRC\LCD1602.C: 'LCD_RW': undefined identifier
+*** ERROR C202 IN LINE 51 OF .\SRC\LCD1602.C: 'P0': undefined identifier
+*** ERROR C202 IN LINE 52 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+*** ERROR C202 IN LINE 54 OF .\SRC\LCD1602.C: 'LCD_EN': undefined identifier
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  13 ERROR(S)
+
+[2025-01-07 10:31:27]	[done]
+	build successfully !
+
+[2025-01-07 10:34:49]	[done]
+	build successfully !
+
+[2025-01-07 10:36:16]	[done]
+	build successfully !
+
+[2025-01-07 10:36:40]	[done]
+	build successfully !
+
+[2025-01-07 10:38:34]	[done]
+	build successfully !
+
+[2025-01-07 10:43:07]	[done]
+	build successfully !
+
+[2025-01-07 10:57:41]	compilation failed at : "e:\51Proj\Calendar\src\LCD1602.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\LCD1602.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\LCD1602.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\LCD1602.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 78 OF .\SRC\LCD1602.C: 'LCD_Pow': missing function-prototype
+*** ERROR C267 IN LINE 78 OF .\SRC\LCD1602.C: 'LCD_Pow': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 10:58:09]	[done]
+	build successfully !
+
+[2025-01-07 11:01:30]	[done]
+	build successfully !
+
+[2025-01-07 11:03:18]	[done]
+	build successfully !
+
+[2025-01-07 11:10:25]	[done]
+	build successfully !
+
+[2025-01-07 11:11:37]	[done]
+	build successfully !
+
+[2025-01-07 11:13:18]	[done]
+	build successfully !
+
+[2025-01-07 11:13:45]	[done]
+	build successfully !
+
+[2025-01-07 11:15:45]	[done]
+	build successfully !
+
+[2025-01-07 11:27:26]	[done]
+	build successfully !
+
+[2025-01-07 11:33:43]	[done]
+	build successfully !
+
+[2025-01-07 14:03:25]	[done]
+	build successfully !
+
+[2025-01-07 14:04:16]	[done]
+	build successfully !
+
+[2025-01-07 14:05:49]	[done]
+	build successfully !
+
+[2025-01-07 14:12:04]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C214 IN LINE 19 OF .\SRC\MAIN.C: illegal pointer conversion
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:13:23]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C214 IN LINE 19 OF .\SRC\MAIN.C: illegal pointer conversion
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:14:29]	[done]
+	build successfully !
+
+[2025-01-07 14:19:45]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C231 IN LINE 33 OF .\SRC\MAIN.C: '_get_char': redefinition
+*** ERROR C231 IN LINE 37 OF .\SRC\MAIN.C: '_get_char': redefinition
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  2 ERROR(S)
+
+[2025-01-07 14:20:21]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C231 IN LINE 8 OF .\SRC\MAIN.C: 'getchar': redefinition
+*** ERROR C231 IN LINE 33 OF .\SRC\MAIN.C: 'getchar': redefinition
+*** ERROR C231 IN LINE 37 OF .\SRC\MAIN.C: 'getchar': redefinition
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  3 ERROR(S)
+
+[2025-01-07 14:22:05]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C231 IN LINE 8 OF .\SRC\MAIN.C: 'getchar': redefinition
+*** ERROR C231 IN LINE 33 OF .\SRC\MAIN.C: 'getchar': redefinition
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  2 ERROR(S)
+
+[2025-01-07 14:22:37]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 34 OF .\SRC\MAIN.C: 'malloc': missing function-prototype
+*** ERROR C267 IN LINE 34 OF .\SRC\MAIN.C: 'malloc': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:23:04]	[done]
+	build successfully !
+
+[2025-01-07 14:25:07]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_ShowSrting': missing function-prototype
+*** ERROR C267 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_ShowSrting': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:26:16]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_ShowSrting': missing function-prototype
+*** ERROR C267 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_ShowSrting': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:28:27]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': missing function-prototype
+*** ERROR C267 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:29:35]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': missing function-prototype
+*** ERROR C267 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:30:20]	[done]
+	build successfully !
+
+[2025-01-07 14:30:58]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': missing function-prototype
+*** ERROR C267 IN LINE 21 OF .\SRC\MAIN.C: 'LCD_Showchar': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:32:48]	[done]
+	build successfully !
+
+[2025-01-07 14:35:15]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 22 OF .\SRC\MAIN.C: 'LCD_ShowSrting': missing function-prototype
+*** ERROR C267 IN LINE 22 OF .\SRC\MAIN.C: 'LCD_ShowSrting': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:43:49]	[done]
+	build successfully !
+
+[2025-01-07 14:45:53]	[done]
+	build successfully !
+
+[2025-01-07 14:46:54]	[done]
+	build successfully !
+
+[2025-01-07 14:47:11]	[done]
+	build successfully !
+
+[2025-01-07 14:47:54]	[done]
+	build successfully !
+
+[2025-01-07 14:48:51]	[done]
+	build successfully !
+
+[2025-01-07 14:50:47]	[done]
+	build successfully !
+
+[2025-01-07 14:55:29]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** WARNING C206 IN LINE 23 OF .\SRC\MAIN.C: 'LCD_ShowSrting': missing function-prototype
+*** ERROR C267 IN LINE 23 OF .\SRC\MAIN.C: 'LCD_ShowSrting': requires ANSI-style prototype
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 14:55:59]	[done]
+	build successfully !
+
+[2025-01-07 14:57:33]	[done]
+	build successfully !
+
+[2025-01-07 14:57:54]	[done]
+	build successfully !
+
+[2025-01-07 14:58:11]	[done]
+	build successfully !
+
+[2025-01-07 14:58:35]	[done]
+	build successfully !
+
+[2025-01-07 14:58:54]	[done]
+	build successfully !
+
+[2025-01-07 14:59:18]	[done]
+	build successfully !
+
+[2025-01-07 14:59:50]	[done]
+	build successfully !
+
+[2025-01-07 15:01:44]	[done]
+	build successfully !
+
+[2025-01-07 15:02:55]	[done]
+	build successfully !
+
+[2025-01-07 15:06:08]	[done]
+	build successfully !
+
+[2025-01-07 15:11:02]	[done]
+	build successfully !
+
+[2025-01-07 15:12:32]	[done]
+	build successfully !
+
+[2025-01-07 15:13:22]	[done]
+	build successfully !
+
+[2025-01-07 15:14:04]	[done]
+	build successfully !
+
+[2025-01-07 15:17:48]	[done]
+	build successfully !
+
+[2025-01-07 16:27:39]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 64 OF .\SRC\MAIN.C: syntax error near 'unsigned', expected '__asm'
+*** ERROR C141 IN LINE 64 OF .\SRC\MAIN.C: syntax error near '}', expected ';'
+*** ERROR C202 IN LINE 66 OF .\SRC\MAIN.C: 'year': undefined identifier
+*** ERROR C202 IN LINE 67 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 71 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 76 OF .\SRC\MAIN.C: 'year': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  6 ERROR(S)
+
+[2025-01-07 16:32:51]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 71 OF .\SRC\MAIN.C: syntax error near 'unsigned', expected '__asm'
+*** ERROR C141 IN LINE 71 OF .\SRC\MAIN.C: syntax error near '}', expected ';'
+*** ERROR C202 IN LINE 73 OF .\SRC\MAIN.C: 'year': undefined identifier
+*** ERROR C202 IN LINE 74 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 78 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 83 OF .\SRC\MAIN.C: 'year': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  6 ERROR(S)
+
+[2025-01-07 16:36:01]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 71 OF .\SRC\MAIN.C: syntax error near 'unsigned', expected '__asm'
+*** ERROR C141 IN LINE 71 OF .\SRC\MAIN.C: syntax error near '}', expected ';'
+*** ERROR C141 IN LINE 73 OF .\SRC\MAIN.C: syntax error near 'int', expected '__asm'
+*** ERROR C202 IN LINE 73 OF .\SRC\MAIN.C: 'year': undefined identifier
+*** ERROR C202 IN LINE 75 OF .\SRC\MAIN.C: 'year': undefined identifier
+*** ERROR C202 IN LINE 76 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 80 OF .\SRC\MAIN.C: 'days_in_month': undefined identifier
+*** ERROR C202 IN LINE 85 OF .\SRC\MAIN.C: 'year': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  8 ERROR(S)
+
+[2025-01-07 16:39:41]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 74 OF .\SRC\MAIN.C: syntax error near 'int', expected '__asm'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 16:40:25]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 74 OF .\SRC\MAIN.C: syntax error near 'int', expected '__asm'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 16:40:36]	[done]
+	build successfully !
+
+[2025-01-07 16:41:21]	[done]
+	build successfully !
+
+[2025-01-07 16:42:28]	[done]
+	build successfully !
+
+[2025-01-07 16:43:14]	[done]
+	build successfully !
+
+[2025-01-07 16:44:02]	link failed !, exit code: 2
+   at unify_builder.Program.Main(String[] args_)
+---
+
+LX51 LINKER/LOCATER V4.66.93.0 - SN: K1DZC-MC1YPC
+COPYRIGHT ARM Germany GmbH 1995 - 2018
+@e:\51Proj\Calendar\build\Release\Calendar.lnp .\build\Release\.obj\src\LCD1602.o,.\build\Release\.obj\src\Timer0.o,.\build\Release\.obj\src\main.o TO .\build\Release\Calendar
+PRINT(.\build\Release\Calendar.map) REMOVEUNUSED
+
+*** ERROR L127: UNRESOLVED EXTERNAL SYMBOL
+    SYMBOL:  TimeC
+    MODULE:  .\BUILD\RELEASE\.OBJ\SRC\MAIN.O (MAIN)
+
+*** ERROR L128: REFERENCE MADE TO UNRESOLVED EXTERNAL
+    SYMBOL:  TimeC
+    MODULE:  .\BUILD\RELEASE\.OBJ\SRC\MAIN.O (MAIN)
+    ADDRESS: 10002D3H
+
+Program Size: data=36.0 xdata=0 const=3 code=960
+LX51 RUN COMPLETE.  0 WARNING(S),  2 ERROR(S)
+
+
+[2025-01-07 16:44:12]	[done]
+	build successfully !
+
+[2025-01-07 17:00:31]	compilation failed at : "e:\51Proj\Calendar\src\Key.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\Key.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\Key.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\Key.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C202 IN LINE 13 OF .\SRC\KEY.C: 'P3_1': undefined identifier
+*** ERROR C202 IN LINE 15 OF .\SRC\KEY.C: 'P3_1': undefined identifier
+*** ERROR C202 IN LINE 19 OF .\SRC\KEY.C: 'P3_0': undefined identifier
+*** ERROR C202 IN LINE 21 OF .\SRC\KEY.C: 'P3_0': undefined identifier
+*** ERROR C202 IN LINE 25 OF .\SRC\KEY.C: 'P3_2': undefined identifier
+*** ERROR C202 IN LINE 27 OF .\SRC\KEY.C: 'P3_2': undefined identifier
+*** ERROR C202 IN LINE 31 OF .\SRC\KEY.C: 'P3_3': undefined identifier
+*** ERROR C202 IN LINE 33 OF .\SRC\KEY.C: 'P3_3': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  8 ERROR(S)
+
+[2025-01-07 17:01:38]	compilation failed at : "e:\51Proj\Calendar\src\Key.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\Key.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\Key.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\Key.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C202 IN LINE 13 OF .\SRC\KEY.C: 'P3_1': undefined identifier
+*** ERROR C202 IN LINE 15 OF .\SRC\KEY.C: 'P3_1': undefined identifier
+*** ERROR C202 IN LINE 19 OF .\SRC\KEY.C: 'P3_0': undefined identifier
+*** ERROR C202 IN LINE 21 OF .\SRC\KEY.C: 'P3_0': undefined identifier
+*** ERROR C202 IN LINE 25 OF .\SRC\KEY.C: 'P3_2': undefined identifier
+*** ERROR C202 IN LINE 27 OF .\SRC\KEY.C: 'P3_2': undefined identifier
+*** ERROR C202 IN LINE 31 OF .\SRC\KEY.C: 'P3_3': undefined identifier
+*** ERROR C202 IN LINE 33 OF .\SRC\KEY.C: 'P3_3': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  8 ERROR(S)
+
+[2025-01-07 17:05:46]	[done]
+	build successfully !
+
+[2025-01-07 17:10:32]	[done]
+	build successfully !
+
+[2025-01-07 17:13:52]	[done]
+	build successfully !
+
+[2025-01-07 17:15:11]	[done]
+	build successfully !
+
+[2025-01-07 17:52:01]	[done]
+	build successfully !
+
+[2025-01-07 17:54:29]	[done]
+	build successfully !
+
+[2025-01-07 17:59:47]	[done]
+	build successfully !
+
+[2025-01-07 18:02:47]	[done]
+	build successfully !
+
+[2025-01-07 18:09:29]	[done]
+	build successfully !
+
+[2025-01-07 18:15:39]	[done]
+	build successfully !
+
+[2025-01-07 18:17:25]	[done]
+	build successfully !
+
+[2025-01-07 20:04:08]	[done]
+	build successfully !
+
+[2025-01-07 20:05:31]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 45 OF .\SRC\MAIN.C: syntax error near '}', expected 'hdata'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-07 20:05:38]	[done]
+	build successfully !
+
+[2025-01-07 20:06:00]	[done]
+	build successfully !
+
+[2025-01-07 20:08:55]	[done]
+	build successfully !
+
+[2025-01-07 20:09:52]	[done]
+	build successfully !
+
+[2025-01-07 20:12:25]	[done]
+	build successfully !
+
+[2025-01-07 20:21:20]	[done]
+	build successfully !
+
+[2025-01-07 20:24:12]	[done]
+	build successfully !
+
+[2025-01-07 20:25:03]	[done]
+	build successfully !
+
+[2025-01-07 20:27:34]	[done]
+	build successfully !
+
+[2025-01-07 20:29:04]	[done]
+	build successfully !
+
+[2025-01-07 20:33:55]	[done]
+	build successfully !
+
+[2025-01-07 20:36:20]	[done]
+	build successfully !
+
+[2025-01-07 20:40:42]	[done]
+	build successfully !
+
+[2025-01-07 20:43:17]	[done]
+	build successfully !
+
+[2025-01-07 20:48:18]	[done]
+	build successfully !
+
+[2025-01-07 20:48:35]	[done]
+	build successfully !
+
+[2025-01-07 20:52:45]	[done]
+	build successfully !
+
+[2025-01-07 20:55:21]	[done]
+	build successfully !
+
+[2025-01-07 20:57:20]	[done]
+	build successfully !
+
+[2025-01-07 21:00:53]	[done]
+	build successfully !
+
+[2025-01-07 21:03:06]	[done]
+	build successfully !
+
+[2025-01-07 21:05:23]	[done]
+	build successfully !
+
+[2025-01-07 21:06:26]	[done]
+	build successfully !
+
+[2025-01-07 21:13:46]	[done]
+	build successfully !
+
+[2025-01-07 21:15:16]	[done]
+	build successfully !
+
+[2025-01-07 21:16:32]	[done]
+	build successfully !
+
+[2025-01-07 21:23:32]	[done]
+	build successfully !
+
+[2025-01-07 21:32:51]	[done]
+	build successfully !
+
+[2025-01-07 21:35:57]	[done]
+	build successfully !
+
+[2025-01-07 21:37:31]	[done]
+	build successfully !
+
+[2025-01-07 21:38:38]	[done]
+	build successfully !
+
+[2025-01-07 21:40:09]	[done]
+	build successfully !
+
+[2025-01-07 21:42:49]	[done]
+	build successfully !
+
+[2025-01-07 21:44:53]	[done]
+	build successfully !
+
+[2025-01-07 21:48:43]	[done]
+	build successfully !
+
+[2025-01-07 21:58:18]	[done]
+	build successfully !
+
+[2025-01-07 22:00:17]	[done]
+	build successfully !
+
+[2025-01-08 10:14:06]	[done]
+	build successfully !
+
+[2025-01-08 10:14:36]	[done]
+	build successfully !
+
+[2025-01-08 10:15:08]	[done]
+	build successfully !
+
+[2025-01-08 13:51:16]	[done]
+	build successfully !
+
+[2025-01-08 14:23:05]	[done]
+	build successfully !
+
+[2025-01-08 14:36:52]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 21 OF .\SRC\MAIN.C: syntax error near ';', expected 'hdata'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-08 14:37:03]	[done]
+	build successfully !
+
+[2025-01-08 14:46:11]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C202 IN LINE 77 OF .\SRC\MAIN.C: 'yearo': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  1 ERROR(S)
+
+[2025-01-08 14:46:30]	[done]
+	build successfully !
+
+[2025-01-08 14:48:13]	[done]
+	build successfully !
+
+[2025-01-08 14:49:17]	[done]
+	build successfully !
+
+[2025-01-08 14:52:31]	[done]
+	build successfully !
+
+[2025-01-08 14:53:53]	[done]
+	build successfully !
+
+[2025-01-08 14:55:06]	[done]
+	build successfully !
+
+[2025-01-08 15:02:26]	[done]
+	build successfully !
+
+[2025-01-08 15:11:37]	compilation failed at : "e:\51Proj\Calendar\src\main.c", exit code: 2
+command: 
+  "E:\KeilC51\C51\BIN\C51.exe" .\src\main.c OMF2 TABS(4) CODE NOCOND SYMBOLS PRINT(.\build\Release\.obj\src\main.lst) INCDIR(../../KeilC51/C51/INC) DEFINE(__UVISION_VERSION='526') OPTIMIZE(8,SPEED) SMALL ROM(LARGE) OBJECT(.\build\Release\.obj\src\main.o)
+   at unify_builder.Program.Main(String[] args_)
+---
+C51 COMPILER V9.59.0.0 - SN: K1DZC-MC1YPC
+COPYRIGHT Copyright (C) 2012 - 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+*** ERROR C141 IN LINE 96 OF .\SRC\MAIN.C: syntax error near 'unsigned', expected '__asm'
+*** ERROR C202 IN LINE 96 OF .\SRC\MAIN.C: 'days': undefined identifier
+*** ERROR C141 IN LINE 98 OF .\SRC\MAIN.C: syntax error near 'int', expected '__asm'
+*** ERROR C202 IN LINE 98 OF .\SRC\MAIN.C: 'i': undefined identifier
+*** ERROR C202 IN LINE 99 OF .\SRC\MAIN.C: 'i': undefined identifier
+*** ERROR C202 IN LINE 100 OF .\SRC\MAIN.C: 'days': undefined identifier
+*** ERROR C202 IN LINE 103 OF .\SRC\MAIN.C: 'days': undefined identifier
+*** ERROR C202 IN LINE 106 OF .\SRC\MAIN.C: 'days': undefined identifier
+*** ERROR C202 IN LINE 108 OF .\SRC\MAIN.C: 'days': undefined identifier
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  9 ERROR(S)
+
+[2025-01-08 15:12:14]	[done]
+	build successfully !
+
+[2025-01-08 15:14:00]	[done]
+	build successfully !
+

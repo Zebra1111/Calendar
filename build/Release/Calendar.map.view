@@ -1,0 +1,3 @@
+tool: KEIL_C51
+fileName: Calendar.map
+elfName: Calendar

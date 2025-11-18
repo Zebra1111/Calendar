@@ -1,0 +1,14 @@
+>>> cc
+
+
+
+>>> ld
+
+
+LX51 LINKER/LOCATER V4.66.93.0 - SN: K1DZC-MC1YPC
+COPYRIGHT ARM Germany GmbH 1995 - 2018
+@e:\51Proj\Calendar\build\Release\Calendar.lnp .\build\Release\.obj\src\Delay.o,.\build\Release\.obj\src\Key.o,.\build\Release\.obj\src\LCD1602.o,.\build\Release\.obj\src\Timer0.o,.\build\Release\.obj\src\main.o TO .\build\Release\Calendar
+PRINT(.\build\Release\Calendar.map) REMOVEUNUSED
+
+Program Size: data=44.0 xdata=0 const=6 code=2304
+LX51 RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,2 @@
+.\build\Release\.obj\src\Delay.o,.\build\Release\.obj\src\Key.o,.\build\Release\.obj\src\LCD1602.o,.\build\Release\.obj\src\Timer0.o,.\build\Release\.obj\src\main.o TO .\build\Release\Calendar
+PRINT(.\build\Release\Calendar.map) REMOVEUNUSED

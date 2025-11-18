@@ -1,0 +1,73 @@
+{
+    "name": "Calendar",
+    "target": "Release",
+    "toolchain": "Keil_C51",
+    "toolchainLocation": "E:\\KeilC51\\C51",
+    "toolchainCfgFile": "c:\\Users\\11927\\.vscode\\extensions\\cl.eide-3.26.1\\res\\data\\models/8051.keil.model.json",
+    "buildMode": "normal|multhread",
+    "showRepathOnLog": true,
+    "threadNum": 16,
+    "rootDir": "e:\\学科\\硬件综合实践\\Calendar",
+    "dumpPath": "build\\Release",
+    "outDir": "build\\Release",
+    "incDirs": [
+        "../../../KeilC51/C51/INC"
+    ],
+    "libDirs": [],
+    "defines": [
+        "__UVISION_VERSION=526"
+    ],
+    "sourceList": [
+        "src/Delay.c",
+        "src/Key.c",
+        "src/LCD1602.c",
+        "src/Timer0.c",
+        "src/main.c"
+    ],
+    "alwaysInBuildSources": [],
+    "sourceParams": {},
+    "options": {
+        "version": 2,
+        "afterBuildTasks": [],
+        "asm-compiler": {},
+        "beforeBuildTasks": [],
+        "c/cpp-compiler": {
+            "optimization-level": "level-8",
+            "optimization-type": "SPEED",
+            "optimization": "8,SPEED"
+        },
+        "global": {
+            "ram-mode": "SMALL",
+            "rom-mode": "LARGE"
+        },
+        "linker": {
+            "output-format": "elf",
+            "remove-unused": true
+        }
+    },
+    "env": {
+        "workspaceFolder": "e:\\学科\\硬件综合实践\\Calendar",
+        "workspaceFolderBasename": "Calendar",
+        "OutDir": "e:\\学科\\硬件综合实践\\Calendar\\build\\Release",
+        "OutDirRoot": "build",
+        "OutDirBase": "build\\Release",
+        "ProjectName": "Calendar",
+        "ConfigName": "Release",
+        "ProjectRoot": "e:\\学科\\硬件综合实践\\Calendar",
+        "ExecutableName": "e:\\学科\\硬件综合实践\\Calendar\\build\\Release\\Calendar",
+        "ChipPackDir": "",
+        "ChipName": "",
+        "SYS_Platform": "win32",
+        "SYS_DirSep": "\\",
+        "SYS_DirSeparator": "\\",
+        "SYS_PathSep": ";",
+        "SYS_PathSeparator": ";",
+        "SYS_EOL": "\r\n",
+        "EIDE_BUILDER_DIR": "c:\\Users\\11927\\.vscode\\extensions\\cl.eide-3.26.1\\res\\tools\\win32\\unify_builder",
+        "EIDE_BINARIES_VER": "12.1.1",
+        "EIDE_MSYS": "C:\\Users\\11927\\.eide\\bin\\builder\\msys\\bin",
+        "EIDE_PY3_CMD": "C:\\Users\\11927\\.eide\\bin\\python36\\python3.exe",
+        "ToolchainRoot": "E:\\KeilC51\\C51"
+    },
+    "sysPaths": []
+}
